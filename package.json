@@ -1,0 +1,21 @@
+{
+  "name": "photo-size-fixer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Resize and compress photograph, signature, thumb impression and declaration to the exact KB size required by Indian government exam forms.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test/imageFixer.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
