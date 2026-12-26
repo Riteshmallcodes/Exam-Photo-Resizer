@@ -1,5 +1,9 @@
 # Photo Size Fixer
 
+**Live tool:** https://riteshmallcodes.github.io/Exam-Photo-Resizer/
+
+![Exam Photo Resizer screenshot](screenshot.png)
+
 Resize and compress your **photograph, signature, thumb impression and handwritten declaration** to the exact KB size required by Indian government exam application forms — SSC, RRB, IBPS, SBI, NEET, JEE, CUET and UPSC.
 
 Every year, lakhs of candidates get stuck at the upload step: *"File size should be between 10 KB and 20 KB."* This tool fixes that in three clicks.
